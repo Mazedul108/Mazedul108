@@ -6,7 +6,7 @@
 </p>
 
 ## 👨‍💻 About me
-Analog IC design engineer working on transistor-level design, simulation and verification of CMOS circuits. B.Sc. in Electrical and Electronic Engineering, RUET.
+Analog Circuit design engineer working on transistor-level design, simulation and verification of CMOS circuits. B.Sc. in Electrical and Electronic Engineering, RUET.
 
 ## ⚙️ Expertise
 | Area | Focus |
@@ -25,4 +25,4 @@ Analog IC design engineer working on transistor-level design, simulation and ver
 
 ## 📚 Publications
 1. **An Energy-Efficient StrongARM Latch Comparator with Preamplifier for High-Resolution 12-Bit SAR ADC Applications**, IEEE PEEIACON 2025. [DOI](https://doi.org/10.1109/PEEIACON69360.2025.11750847)
-2. **A Low-Noise, Power-Efficient Class-AB Amplifier in 55-nm CMOS Technology**, IEEE MARSCON 2026 (presented)
+2. **A Low-Noise, Power-Efficient Class-AB Amplifier in 55-nm CMOS Technology**, IEEE MARSCON 2026. [DOI].(https://doi.org/10.1109/MARSCON68779.2026.11823864)
